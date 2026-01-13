@@ -9,13 +9,13 @@ const timezone = require("dayjs/plugin/timezone");
 dayjs.extend(utc);
 dayjs.extend(timezone);
 healthrouter.get("/health", async (req, res) => {
-    const istTime = dayjs().tz("Asia/Kolkata").format("DD MMM YYYY, h:mm:ss A");
+  const istTime = dayjs().tz("Asia/Kolkata").format("DD MMM YYYY, h:mm:ss A");
 
-    res.json({
-        status: "Active",
-        server: "PeoplePost Backend",
-        timestamp: istTime,
-    });
+  res.json({
+    status: "Active",
+    server: "PeoplePost Backend",
+    timestamp: istTime,
+  });
 })
 
 healthrouter.get("/cors-check", (req, res) => {
