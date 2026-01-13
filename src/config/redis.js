@@ -4,7 +4,7 @@ const client = createClient({
     url: process.env.REDIS_URL, 
     socket: {
         // This is critical for connecting from your laptop to Render
-        tls: true,
+        tls: false,
         rejectUnauthorized: false 
     }
 });
